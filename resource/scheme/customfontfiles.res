@@ -31,15 +31,15 @@ Scheme
 		
 			"russian"
 			{
-				"range" "0x0020 0x017F"
+				"range" "0x0020 0x04FF"
 			}	
 			"ukrainian"
 			{
-				"range" "0x0020 0x017F"
+				"range" "0x0020 0x04FF"
 			}
 			"bulgarian"
 			{
-				"range" "0x0020 0x017F"
+				"range" "0x0020 0x04FF"
 			}
 			"czech"
 			{
@@ -114,15 +114,15 @@ Scheme
 		
 			"russian"
 			{
-				"range" "0x0020 0x017F"
+				"range" "0x0020 0x04FF"
 			}	
 			"ukrainian"
 			{
-				"range" "0x0020 0x017F"
+				"range" "0x0020 0x04FF"
 			}
 			"bulgarian"
 			{
-				"range" "0x0020 0x017F"
+				"range" "0x0020 0x04FF"
 			}
 			"czech"
 			{
@@ -197,15 +197,15 @@ Scheme
 
 			"russian"
 			{
-				"range" "0x0020 0x017F"
+				"range" "0x0020 0x04FF"
 			}	
 			"ukrainian"
 			{
-				"range" "0x0020 0x017F"
+				"range" "0x0020 0x04FF"
 			}
 			"bulgarian"
 			{
-				"range" "0x0020 0x017F"
+				"range" "0x0020 0x04FF"
 			}
 			"czech"
 			{
@@ -280,15 +280,15 @@ Scheme
 		
 			"russian"
 			{
-				"range" "0x0020 0x017F"
+				"range" "0x0020 0x04FF"
 			}	
 			"ukrainian"
 			{
-				"range" "0x0020 0x017F"
+				"range" "0x0020 0x04FF"
 			}
 			"bulgarian"
 			{
-				"range" "0x0020 0x017F"
+				"range" "0x0020 0x04FF"
 			}
 			"czech"
 			{
@@ -363,15 +363,15 @@ Scheme
 
 			"russian"
 			{
-				"range" "0x0020 0x017F"
+				"range" "0x0020 0x04FF"
 			}	
 			"ukrainian"
 			{
-				"range" "0x0020 0x017F"
+				"range" "0x0020 0x04FF"
 			}
 			"bulgarian"
 			{
-				"range" "0x0020 0x017F"
+				"range" "0x0020 0x04FF"
 			}
 			"czech"
 			{
