@@ -144,7 +144,6 @@
 		"fieldName"		"HealthBG"
 		"xpos"			"99"
 		"ypos"			"33"
-		"xpos_minmode"			"c-327"
 		"zpos"			"1"
 		"wide"			"118"
 		"tall"			"58"
