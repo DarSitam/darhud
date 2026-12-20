@@ -101,7 +101,7 @@
 	"HudButton"
 	{
 		"label"			""
-		"command" 		"engine cl_mainmenu_safemode 1; mat_queue_mode 0"
+		"command" 		"engine cl_mainmenu_safemode 1; mat_queue_mode 0; con_timestamp 0"
 		"subimage"		"glyph_workshop_edit"
 		"tooltip" 		"Hud Options"
 	}
